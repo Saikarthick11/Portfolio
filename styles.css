@@ -33,3 +33,6 @@ body{font-family:'DM Sans',sans-serif}h1,h2,h3,.tl-role,.monogram{font-family:'O
 .name-letter{display:inline-block;white-space:pre;animation:name-letter-in .42s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--letter-delay)}
 @keyframes name-letter-in{from{opacity:0;transform:translateY(9px);filter:blur(3px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
 @media(prefers-reduced-motion:reduce){.name-letter{animation:none!important;opacity:1;transform:none;filter:none}}
+
+/* Allow all profile links to wrap without clipping. */
+.socials{flex-wrap:wrap;gap:12px 16px}.socials a{white-space:nowrap}
